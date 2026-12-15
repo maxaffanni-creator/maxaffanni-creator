@@ -1,4 +1,4 @@
-![Bannière](assets/banner.jpg)
+![Bannière](assets/banner_alpha.png)
 
 # Maxime Affanni
  
