@@ -1,3 +1,5 @@
+![Bannière](assets/banner.jpg)
+
 # Maxime Affanni
  
 **Data Analyst · Nantes**
